@@ -1,0 +1,6 @@
+framework module Pods_168SnippetSave {
+  umbrella header "Pods-168SnippetSave-umbrella.h"
+
+  export *
+  module * { export * }
+}
